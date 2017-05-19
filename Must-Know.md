@@ -1,4 +1,4 @@
-# Statistical Modeling
+## Statistical Modeling
 
 - An Introduction to Statistical Learning - James, Witten, Hastie, & Tibshirani
     + [book](http://amzn.com/1461471370) | [pdf](http://www-bcf.usc.edu/~gareth/ISL/ISLR%20First%20Printing.pdf)
